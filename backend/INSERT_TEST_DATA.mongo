@@ -1,0 +1,22 @@
+// Script to insert test data into MongoDB
+// Run this in MongoDB shell or using mongosh
+
+use studentDB
+
+db.LoginStu.insertMany([
+  {
+    PRN: 260240320008,
+    Name: "Akash Choudhary"
+  },
+  {
+    PRN: 260240320001,
+    Name: "Aadil Ansari"
+  },
+  {
+    PRN: 260240320002,
+    Name: "Test User"
+  }
+])
+
+// Verify insertion
+db.LoginStu.find()
